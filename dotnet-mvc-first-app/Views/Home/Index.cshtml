@@ -1,0 +1,84 @@
+﻿@{
+    ViewData["Title"] = "Dashboard";
+    Layout = "~/Views/Shared/_LayoutDashboard.cshtml";
+}
+
+<style>
+    /* Background gradient pink */
+    body {
+        background: linear-gradient(135deg, #ffe6f0, #ffb3d9);
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        color: #333;
+    }
+
+    .dashboard-container {
+        padding: 50px 20px;
+    }
+
+    .welcome-card {
+        background: #fff0f5;
+        border-radius: 20px;
+        padding: 40px;
+        box-shadow: 0 10px 25px rgba(255, 192, 203, 0.3);
+        max-width: 800px;
+        margin: auto;
+        text-align: center;
+    }
+
+        .welcome-card h1 {
+            color: #ff69b4;
+            font-size: 3rem;
+            margin-bottom: 20px;
+            font-weight: bold;
+        }
+
+        .welcome-card p {
+            font-size: 1.2rem;
+            color: #ff3399;
+        }
+
+        .welcome-card a {
+            color: #ff1493;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+            .welcome-card a:hover {
+                text-decoration: underline;
+            }
+
+    /* Pink decorative circles */
+    .circle {
+        position: absolute;
+        border-radius: 50%;
+        opacity: 0.3;
+    }
+
+    .circle1 {
+        width: 150px;
+        height: 150px;
+        background: #ff99cc;
+        top: 50px;
+        left: 30px;
+    }
+
+    .circle2 {
+        width: 200px;
+        height: 200px;
+        background: #ff66b2;
+        bottom: 50px;
+        right: 50px;
+    }
+</style>
+
+<div class="dashboard-container">
+    <!-- Decorative Circles -->
+    <div class="circle circle1"></div>
+    <div class="circle circle2"></div>
+
+    <!-- Welcome Card -->
+    <div class="welcome-card">
+        <h1>Welcome!</h1>
+        <p>Learn about <a href="https://learn.microsoft.com/aspnet/core" target="_blank">building Web apps with ASP.NET Core</a>.</p>
+    </div>
+</div>

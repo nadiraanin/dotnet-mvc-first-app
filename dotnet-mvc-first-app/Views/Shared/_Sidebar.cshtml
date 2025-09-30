@@ -1,0 +1,45 @@
+﻿<!--begin::Sidebar-->
+<aside class="app-sidebar bg-body-secondary shadow" data-bs-theme="dark">
+    <!--begin::Sidebar Brand-->
+    <div class="sidebar-brand">
+        <a href="~/dist/index.html" class="brand-link">
+            <img src="~/dist/assets/img/AdminLTELogo.png"
+                 alt="AdminLTE Logo"
+                 class="brand-image opacity-75 shadow" />
+            <span class="brand-text fw-light">AdminLTE 4</span>
+        </a>
+    </div>
+    <!--end::Sidebar Brand-->
+
+    <!--begin::Sidebar Wrapper-->
+    <div class="sidebar-wrapper">
+        <nav class="mt-2">
+            <ul class="nav sidebar-menu flex-column"
+                data-lte-toggle="treeview"
+                role="navigation"
+                aria-label="Main navigation"
+                data-accordion="false"
+                id="navigation">
+                
+                <!-- Dashboard -->
+                <li class="nav-item">
+                    <a class="btn btn-default btn-flat nav-link text-light" asp-area="" asp-controller="Dashboard" asp-action="Index">
+                        <i class="nav-icon bi bi-speedometer"></i>
+                        <p>Dashboard</p>
+                    </a>
+                </li>
+   
+                <!-- Login -->
+                <li class="nav-item">
+                    <a class="btn btn-default btn-flat nav-link text-light" asp-area="" asp-controller="Auth" asp-action="Login">
+                        <i class="nav-icon bi bi-box-arrow-in-right"></i>
+                        <p>Login</p>
+                    </a>
+                </li>
+
+            </ul>
+        </nav>
+    </div>
+    <!--end::Sidebar Wrapper-->
+</aside>
+<!--end::Sidebar-->

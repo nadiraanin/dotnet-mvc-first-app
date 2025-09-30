@@ -1,0 +1,127 @@
+﻿@{
+    Layout = "~/Views/Shared/_LayoutDashboard.cshtml";
+    ViewData["Title"] = "Dashboard";
+}
+
+<style>
+    body {
+        background: linear-gradient(135deg, #ffe6f0, #ffccd9);
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        color: #333;
+    }
+
+    .dashboard-container {
+        padding: 50px 20px;
+        min-height: 80vh;
+        position: relative;
+    }
+
+    .welcome-card {
+        background: #fff0f5;
+        border-radius: 20px;
+        padding: 50px 40px;
+        box-shadow: 0 10px 25px rgba(255, 105, 180, 0.3);
+        max-width: 800px;
+        margin: auto;
+        text-align: center;
+    }
+
+        .welcome-card h2 {
+            color: #ff69b4;
+            font-size: 2.8rem;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        .welcome-card p {
+            color: #ff3399;
+            font-size: 1.2rem;
+            margin-bottom: 0;
+        }
+
+    /* Stats Cards */
+    .stats-row {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 25px;
+        margin-top: 50px;
+    }
+
+    .stat-card {
+        background: #ffd6e8;
+        border-radius: 15px;
+        padding: 20px;
+        width: 220px;
+        text-align: center;
+        box-shadow: 0 5px 15px rgba(255, 105, 180, 0.3);
+        transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+        .stat-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(255, 105, 180, 0.4);
+        }
+
+        .stat-card h3 {
+            color: #ff1493;
+            margin-bottom: 10px;
+        }
+
+        .stat-card p {
+            font-size: 1.5rem;
+            color: #ff3399;
+            font-weight: bold;
+        }
+
+    /* Decorative pink circles */
+    .circle {
+        position: absolute;
+        border-radius: 50%;
+        opacity: 0.2;
+    }
+
+    .circle1 {
+        width: 150px;
+        height: 150px;
+        background: #ff99cc;
+        top: 20px;
+        left: 20px;
+    }
+
+    .circle2 {
+        width: 200px;
+        height: 200px;
+        background: #ff66b2;
+        bottom: 40px;
+        right: 30px;
+    }
+</style>
+
+<div class="dashboard-container">
+    <!-- Decorative Circles -->
+    <div class="circle circle1"></div>
+    <div class="circle circle2"></div>
+
+    <!-- Welcome Card -->
+    <div class="welcome-card">
+        <h2>Selamat Datang di Dashboard</h2>
+        <p>Ini adalah halaman dashboard kamu yang serba pink dan aesthetic!</p>
+    </div>
+
+    <!-- Stats Cards -->
+    <div class="stats-row">
+        <div class="stat-card">
+            <h3>Users</h3>
+            <p>150</p>
+        </div>
+        <div class="stat-card">
+            <h3>Orders</h3>
+            <p>75</p>
+        </div>
+        <div class="stat-card">
+            <h3>Revenue</h3>
+            <p>$5,200</p>
+        </div>
+    </div>
+</div>
