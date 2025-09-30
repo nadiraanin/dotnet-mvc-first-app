@@ -4,20 +4,116 @@
     Layout = "~/Views/Shared/_LayoutDashboard.cshtml";
 }
 
+<style>
+    body {
+        background: linear-gradient(135deg, #ffe6f0, #ffccd9);
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        color: #333;
+    }
+
+    .card-primary {
+        background-color: #fff0f5 !important;
+        border: none;
+        box-shadow: 0 10px 25px rgba(255, 105, 180, 0.2);
+    }
+
+    .card-header {
+        background-color: #ff99cc !important;
+        color: #fff;
+        font-weight: bold;
+        border-bottom: none;
+    }
+
+    .nav-pills .nav-link.active {
+        background-color: #ff66b2 !important;
+        color: #fff !important;
+    }
+
+    .nav-pills .nav-link {
+        color: #ff1493;
+    }
+
+    .profile-user-img {
+        border: 5px solid #ffb3d9;
+    }
+
+    .profile-username {
+        color: #ff1493;
+        font-weight: bold;
+    }
+
+    .text-muted {
+        color: #ff66b2 !important;
+    }
+
+    .list-group-item {
+        background-color: #ffe6f0;
+        border: none;
+        margin-bottom: 5px;
+        border-radius: 10px;
+    }
+
+    .btn-primary {
+        background-color: #ff66b2;
+        border: none;
+        transition: 0.3s;
+    }
+
+        .btn-primary:hover {
+            background-color: #ff1493;
+        }
+
+    .btn-danger {
+        background-color: #ff3399;
+        border: none;
+        transition: 0.3s;
+    }
+
+        .btn-danger:hover {
+            background-color: #ff1493;
+        }
+
+    /* Optional: decorative pink circles */
+    .circle {
+        position: absolute;
+        border-radius: 50%;
+        opacity: 0.2;
+    }
+
+    .circle1 {
+        width: 120px;
+        height: 120px;
+        background: #ff99cc;
+        top: 30px;
+        left: 20px;
+    }
+
+    .circle2 {
+        width: 180px;
+        height: 180px;
+        background: #ff66b2;
+        bottom: 40px;
+        right: 30px;
+    }
+</style>
+
+<div class="circle circle1"></div>
+<div class="circle circle2"></div>
+
 <section class="content-header">
     <div class="container-fluid">
         <div class="row mb-2">
             <div class="col-sm-6">
-                <h1>Profile</h1>
+                <h1 style="color:#ff1493;">Profile</h1>
             </div>
             <div class="col-sm-6">
                 <ol class="breadcrumb float-sm-right">
-                    <li class="breadcrumb-item"><a asp-controller="Dashboard" asp-action="Index">Home</a></li>
-                    <li class="breadcrumb-item active">Profile</li>
+                    <li class="breadcrumb-item"><a asp-controller="Dashboard" asp-action="Index" style="color:#ff1493;">Home</a></li>
+                    <li class="breadcrumb-item active" style="color:#ff66b2;">Profile</li>
                 </ol>
             </div>
         </div>
-    </div><!-- /.container-fluid -->
+    </div>
 </section>
 
 <section class="content">
@@ -29,7 +125,7 @@
                     <div class="card-body box-profile">
                         <div class="text-center">
                             <img class="profile-user-img img-fluid rounded-circle"
-                                 src="~/dist/assets/img/user3-128x128.jpg"
+                                 src="~/dist/assets/img/user4-128x128.jpg"
                                  alt="User profile picture">
                         </div>
 
@@ -40,6 +136,7 @@
                             <li class="list-group-item d-flex justify-content-between">
                                 <span>Followers</span>
                                 <span>@Model.FollowersCount</span>
+                            </li>
                             <li class="list-group-item d-flex justify-content-between">
                                 <span>Following</span>
                                 <span>@Model.FollowingCount</span>
@@ -68,7 +165,7 @@
                             <li class="nav-item"><a class="nav-link" href="#timeline" data-toggle="tab">Timeline</a></li>
                             <li class="nav-item"><a class="nav-link" href="#settings" data-toggle="tab">Settings</a></li>
                         </ul>
-                    </div><!-- /.card-header -->
+                    </div>
                     <div class="card-body">
                         <div class="tab-content">
                             <!-- Activity Tab -->
@@ -107,7 +204,8 @@
                                     </div>
                                 </form>
                             </div>
-                            <!-- /.tab-pane -->
+                        </div>
+                    </div>
                         </div>
                         <!-- /.tab-content -->
                     </div><!-- /.card-body -->

@@ -1,8 +1,137 @@
 ﻿@{
     ViewData["Title"] = "Blog Page";
+    Layout = "~/Views/Shared/_LayoutDashboard.cshtml";
 }
 
-<div class="text-center">
-    <h1 class="display-4">Welcome to Blog Page</h1>
-    <p>Use this area to provide additional information.</p>
+<style>
+    body {
+        background: linear-gradient(135deg, #ffe6f0, #ffcce0);
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        color: #333;
+    }
+
+    .blog-container {
+        padding: 50px 20px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        min-height: 80vh;
+        position: relative;
+    }
+
+    .blog-header {
+        text-align: center;
+        margin-bottom: 50px;
+    }
+
+        .blog-header h1 {
+            color: #ff69b4;
+            font-size: 2.8rem;
+            font-weight: bold;
+        }
+
+        .blog-header p {
+            color: #ff3399;
+            font-size: 1.2rem;
+        }
+
+    .blog-cards {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 25px;
+    }
+
+    .blog-card {
+        background: #fff0f5;
+        border-radius: 20px;
+        box-shadow: 0 10px 25px rgba(255, 105, 180, 0.3);
+        padding: 20px;
+        width: 280px;
+        text-align: center;
+        transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+        .blog-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(255, 105, 180, 0.4);
+        }
+
+        .blog-card h3 {
+            color: #ff1493;
+            margin-bottom: 15px;
+}
+
+        .blog-card p {
+            color: #ff66b2;
+            font-size: 1rem;
+            line-height: 1.4;
+        }
+
+        .blog-card a {
+            display: inline-block;
+            margin-top: 10px;
+            color: #ff1493;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+            .blog-card a:hover {
+                text-decoration: underline;
+            }
+
+    /* Decorative pink circles */
+    .circle {
+        position: absolute;
+        border-radius: 50%;
+        opacity: 0.2;
+    }
+
+    .circle1 {
+        width: 150px;
+        height: 150px;
+        background: #ff99cc;
+        top: 20px;
+        left: 20px;
+    }
+
+    .circle2 {
+        width: 200px;
+        height: 200px;
+        background: #ff66b2;
+        bottom: 30px;
+        right: 30px;
+    }
+</style>
+
+<div class="blog-container">
+    <!-- Decorative Circles -->
+    <div class="circle circle1"></div>
+    <div class="circle circle2"></div>
+
+    <div class="blog-header">
+        <h1>Welcome to Blog Page</h1>
+        <p>Use this area to share your latest updates or articles.</p>
+    </div>
+
+    <div class="blog-cards">
+        <!-- Sample Blog Card -->
+        <div class="blog-card">
+            <h3>Pink Themed Design Tips</h3>
+            <p>Learn how to design aesthetic pink dashboards that look modern and cute!</p>
+            <a href="#">Read More</a>
+        </div>
+
+        <div class="blog-card">
+            <h3>ASP.NET Core Blog Setup</h3>
+            <p>Step-by-step guide to set up a blog page using ASP.NET Core MVC.</p>
+            <a href="#">Read More</a>
+        </div>
+
+        <div class="blog-card">
+            <h3>UI/UX Tricks</h3>
+            <p>How to make your dashboard more user-friendly and visually appealing.</p>
+            <a href="#">Read More</a>
+        </div>
+    </div>
 </div>

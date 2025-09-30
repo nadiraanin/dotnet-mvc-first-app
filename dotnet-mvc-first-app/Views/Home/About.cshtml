@@ -1,8 +1,91 @@
 ﻿@{
     ViewData["Title"] = "About Page";
+    Layout = "~/Views/Shared/_LayoutDashboard.cshtml";
 }
 
-<div class="text-center">
-    <h1 class="display-4">Welcome to About Page</h1>
-    <p>Use this area to provide additional information.</p>
+<style>
+    body {
+        background: linear-gradient(135deg, #ffe6f0, #ffccdd);
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        color: #333;
+}
+
+    .about-container {
+        min-height: 80vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 50px 20px;
+    }
+
+    .about-card {
+        background: #fff0f5;
+        border-radius: 20px;
+        padding: 50px 40px;
+        box-shadow: 0 10px 25px rgba(255, 105, 180, 0.3);
+        max-width: 800px;
+        text-align: center;
+    }
+
+        .about-card h1 {
+            color: #ff69b4;
+            font-size: 2.8rem;
+            margin-bottom: 20px;
+            font-weight: bold;
+        }
+
+        .about-card p {
+            font-size: 1.2rem;
+            color: #ff3399;
+            line-height: 1.6;
+        }
+
+        .about-card a {
+            color: #ff1493;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+            .about-card a:hover {
+                text-decoration: underline;
+            }
+
+    /* Decorative pink circles */
+    .circle {
+        position: absolute;
+        border-radius: 50%;
+        opacity: 0.2;
+    }
+
+    .circle1 {
+        width: 150px;
+        height: 150px;
+        background: #ff99cc;
+        top: 30px;
+        left: 20px;
+    }
+
+    .circle2 {
+        width: 200px;
+        height: 200px;
+        background: #ff66b2;
+        bottom: 40px;
+        right: 30px;
+    }
+</style>
+
+<div class="about-container">
+    <!-- Decorative Circles -->
+    <div class="circle circle1"></div>
+    <div class="circle circle2"></div>
+
+    <div class="about-card">
+        <h1>About Us</h1>
+        <p>
+            This is the About Page of your dashboard. <br />
+            Use this section to provide more details about your application, team, or services.
+            Keep it short, pink, and aesthetic!
+            Learn more about <a href="https://learn.microsoft.com/aspnet/core" target="_blank">ASP.NET Core</a>.
+        </p>
+    </div>
 </div>
