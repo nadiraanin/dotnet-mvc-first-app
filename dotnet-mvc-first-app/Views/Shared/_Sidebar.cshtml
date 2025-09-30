@@ -10,7 +10,6 @@
         </a>
     </div>
     <!--end::Sidebar Brand-->
-
     <!--begin::Sidebar Wrapper-->
     <div class="sidebar-wrapper">
         <nav class="mt-2">
@@ -20,18 +19,18 @@
                 aria-label="Main navigation"
                 data-accordion="false"
                 id="navigation">
-                
+
                 <!-- Dashboard -->
                 <li class="nav-item">
-                    <a class="btn btn-default btn-flat nav-link text-light" asp-area="" asp-controller="Dashboard" asp-action="Index">
+                    <a asp-controller="Dashboard" asp-action="Index" class="btn btn-default btn-flat nav-link text-light">
                         <i class="nav-icon bi bi-speedometer"></i>
                         <p>Dashboard</p>
                     </a>
                 </li>
-   
+
                 <!-- Login -->
                 <li class="nav-item">
-                    <a class="btn btn-default btn-flat nav-link text-light" asp-area="" asp-controller="Auth" asp-action="Login">
+                    <a asp-controller="Auth" asp-action="Login" class="btn btn-default btn-flat nav-link text-light">
                         <i class="nav-icon bi bi-box-arrow-in-right"></i>
                         <p>Login</p>
                     </a>

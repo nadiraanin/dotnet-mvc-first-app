@@ -151,8 +151,10 @@
                             <b>Edit Profile</b>
                         </a>
                     </div>
+                    <!-- /.card-body -->
                 </div>
             </div>
+            <!-- /.col -->
 
             <!-- Kolom kanan: detail / tabs -->
             <div class="col-md-8">
@@ -166,12 +168,20 @@
                     </div>
                     <div class="card-body">
                         <div class="tab-content">
+                            <!-- Activity Tab -->
                             <div class="active tab-pane" id="activity">
+                                <!-- Misalnya list aktivitas pengguna -->
                                 <p>Here’s where activity goes...</p>
                             </div>
+                            <!-- /.tab-pane -->
+
+                            <!-- Timeline Tab -->
                             <div class="tab-pane" id="timeline">
                                 <p>Timeline content...</p>
                             </div>
+                            <!-- /.tab-pane -->
+
+                            <!-- Settings Tab -->
                             <div class="tab-pane" id="settings">
                                 <form class="form-horizontal" method="post" asp-action="UpdateProfile">
                                     <div class="form-group row">
@@ -186,6 +196,7 @@
                                             <input type="email" class="form-control" id="inputEmail" name="Email" value="@Model.Email" placeholder="Email">
                                         </div>
                                     </div>
+                                    <!-- Tambah input lain sesuai kebutuhan -->
                                     <div class="form-group row">
                                         <div class="offset-sm-2 col-sm-10">
                                             <button type="submit" class="btn btn-danger">Submit</button>
@@ -195,8 +206,14 @@
                             </div>
                         </div>
                     </div>
+                        </div>
+                        <!-- /.tab-content -->
+                    </div><!-- /.card-body -->
                 </div>
+                <!-- /.card -->
             </div>
+            <!-- /.col -->
         </div>
-    </div>
+        <!-- /.row -->
+    </div><!-- /.container-fluid -->
 </section>
